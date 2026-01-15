@@ -1,5 +1,11 @@
-## Hi there 👋
+## Hi there, I'm Rafael 👋
+I am a cybersecurity student who is also building skills in web development. I enjoy learning how websites are structured, styled, and maintained using modern tools like Git and GitHub.
 
+I have experience working with HTML and CSS from previous coursework, and I am currently focused on improving my understanding of version control, responsive design, and real-world development workflows.
+
+I like learning by building projects and figuring things out hands-on. Outside of school, I enjoy playing guitar in my free time.
+
+Thanks for stopping by.
 <!--
 **Rghost512/Rghost512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
